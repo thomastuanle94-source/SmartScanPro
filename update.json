@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "title": "SmartScan v1.2.0",
+  "versionCode": 6,
+  "versionName": "1.4.0",
+  "title": "SmartScan v1.4.0",
   "downloadUrl": "https://github.com/thomastuanle94-source/SmartScan/releases/latest/download/SmartScan-latest.apk",
-  "releaseNotes": "- Tự động scan hàng loạt (Auto-Batch) nhận diện 4 góc trực tiếp qua camera\n- Tự động căn thẳng góc, cắt sát viền và lọc nét HD kiểu CamScanner\n- Quét CCCD 2 mặt tự động ghép lên 1 trang A4\n- Nhận diện văn bản OCR offline, quét mã QR, chữ ký điện tử & xuất PDF A4\n- Tự động kiểm tra và cập nhật phiên bản mới qua GitHub (update.json)",
+  "releaseNotes": "- Thêm mục Cài đặt giao diện & Scan: tùy chọn 6 màu chủ đạo, bật/tắt chế độ nền tối (Dark Mode), đổi kiểu Font chữ & thanh kéo Cỡ chữ (85% - 130%)\n- Lưu màu scan mặc định trước khi chụp & giao diện Tự cập nhật ứng dụng mới\n- Tự động căn 4 góc tài liệu ổn định không nhảy khung, tự động scan hàng loạt & lọc nét HD",
   "forceUpdate": false,
   "updatedAt": "2026-12-27"
 }
