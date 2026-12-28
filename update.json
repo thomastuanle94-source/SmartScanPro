@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.0",
-  "title": "SmartScan v1.4.0",
+  "versionCode": 8,
+  "versionName": "2.1.0",
+  "title": "SmartScan v2.1.0 (Bộ Icon hiện đại & Giao diện chuẩn Pro)",
   "downloadUrl": "https://github.com/thomastuanle94-source/SmartScan/releases/latest/download/SmartScan-latest.apk",
-  "releaseNotes": "- Thêm mục Cài đặt giao diện & Scan: tùy chọn 6 màu chủ đạo, bật/tắt chế độ nền tối (Dark Mode), đổi kiểu Font chữ & thanh kéo Cỡ chữ (85% - 130%)\n- Lưu màu scan mặc định trước khi chụp & giao diện Tự cập nhật ứng dụng mới\n- Tự động căn 4 góc tài liệu ổn định không nhảy khung, tự động scan hàng loạt & lọc nét HD",
+  "releaseNotes": "- Nâng cấp toàn bộ biểu tượng ứng dụng (Adaptive Icon gradient đa lớp + tia laser phát sáng + hỗ trợ icon theo chủ đề Android 13+)\n- Bộ icon bo tròn mềm mại (Rounded Gradient Squircles) phong cách OneUI 7 / iOS 18 sang trọng, dễ nhìn\n- Giao diện 4 tab chuẩn CamScanner không quảng cáo, quét hàng loạt tự căn 4 góc ổn định, chọn màu trước khi scan, Cài đặt Màu/Font & Tự cập nhật",
   "forceUpdate": false,
-  "updatedAt": "2026-12-27"
+  "updatedAt": "2026-12-28"
 }
