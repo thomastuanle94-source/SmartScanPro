@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3.2",
-  "title": "SmartScan v2.3.2 (Tự tải & cài cập nhật trực tiếp ngay trong app)",
-  "downloadUrl": "https://github.com/thomastuanle94-source/SmartScanPro/releases/download/v2.3.2/SmartScan-v2.3.2.apk",
-  "releaseNotes": "- Khôi phục cơ chế tự tải & tự mở cài đặt cập nhật ngay bên trong app (có thanh tiến trình 0% - 100%, không cần mở Chrome hay tự tìm file tải về)\n- Thêm kiểm tra chống lỗi 404: tự xác minh file APK có thật trên GitHub Releases trước khi báo cập nhật\n- Giữ nguyên lõi Google ML Kit AI Document Scanner chuẩn 4 góc cho Chụp đơn & Chụp loạt + 4 tab không quảng cáo",
+  "versionCode": 15,
+  "versionName": "2.4.0",
+  "title": "SmartScan v2.4.0 (Trình chỉnh sửa hàng loạt 1 lần duy nhất cho cả xấp tài liệu)",
+  "downloadUrl": "https://github.com/thomastuanle94-source/SmartScanPro/releases/download/v2.4.0/SmartScan-v2.4.0.apk",
+  "releaseNotes": "- Nâng cấp Chế độ Chụp loạt (Batch Mode): chụp liên tục toàn bộ xấp tài liệu vào hàng đợi không ngắt quãng, sau khi bấm Hoàn thành mới mở 1 Trình chỉnh sửa hàng loạt duy nhất trước khi xuất file\n- Hỗ trợ cắt viền 4 góc từng trang, xoay trang, chỉnh độ sáng/tương phản, lọc màu, đóng dấu mờ & chèn chữ ký với công tắc 'Áp dụng cho TẤT CẢ các trang' chỉ 1 chạm\n- Hỗ trợ dải ảnh thu nhỏ chuyển nhanh từng trang, xóa trang lỗi và lưu xuất PDF đồng loạt\n- Giữ trọn lõi Google ML Kit AI Document Scanner chuẩn 4 góc & tự động cập nhật trực tiếp trong app",
   "forceUpdate": false,
   "updatedAt": "2026-12-29"
 }
