@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "2.3.1",
-  "title": "SmartScan v2.3.1 (Khôi phục khung AI chuẩn v2.2.0 cho cả Chụp đơn & Chụp loạt)",
-  "downloadUrl": "https://github.com/thomastuanle94-source/SmartScanPro/releases/download/v2.3.1/SmartScan-v2.3.1.apk",
-  "releaseNotes": "- Khắc phục triệt để lỗi lệch khung ở v2.3.0: khôi phục mặc định lõi Google ML Kit AI Document Scanner chuẩn xác 4 góc như v2.2.0 cho cả 'Chụp đơn' (1 trang) và 'Chụp loạt' (tối đa 50 trang)\n- Mẹo bấm chụp tay không tự chụp: trong màn hình quét AI, nhấn 1 lần nút 'Thủ công (Manual)' góc trên — máy sẽ nhớ chế độ bấm chụp tay mà vẫn giữ khung AI bắt đúng 4 góc giấy 100%\n- Bảo mật tối ưu chỉ 2 quyền (Camera + Internet HTTPS), chữ ký APK v2 + v3 hợp lệ",
+  "versionCode": 14,
+  "versionName": "2.3.2",
+  "title": "SmartScan v2.3.2 (Tự tải & cài cập nhật trực tiếp ngay trong app)",
+  "downloadUrl": "https://github.com/thomastuanle94-source/SmartScanPro/releases/download/v2.3.2/SmartScan-v2.3.2.apk",
+  "releaseNotes": "- Khôi phục cơ chế tự tải & tự mở cài đặt cập nhật ngay bên trong app (có thanh tiến trình 0% - 100%, không cần mở Chrome hay tự tìm file tải về)\n- Thêm kiểm tra chống lỗi 404: tự xác minh file APK có thật trên GitHub Releases trước khi báo cập nhật\n- Giữ nguyên lõi Google ML Kit AI Document Scanner chuẩn 4 góc cho Chụp đơn & Chụp loạt + 4 tab không quảng cáo",
   "forceUpdate": false,
   "updatedAt": "2026-12-29"
 }
