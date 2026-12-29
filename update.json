@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "2.1.1",
-  "title": "SmartScan v2.1.1 (Sửa lỗi tự động cập nhật SmartScanPro)",
-  "downloadUrl": "https://github.com/thomastuanle94-source/SmartScanPro/releases/download/v2.1.1/SmartScan-v2.1.1.apk",
-  "releaseNotes": "- Sửa link tự cập nhật mặc định sang đúng kho SmartScanPro và tự động dò file APK mới nhất trên GitHub Releases\n- Giữ trọn bộ Icon hiện đại (Adaptive Icon gradient + Rounded Squircles), giao diện 4 tab không quảng cáo, quét hàng loạt & Cài đặt Màu/Font",
+  "versionCode": 11,
+  "versionName": "2.2.0",
+  "title": "SmartScan v2.2.0 (Tích hợp Máy quét AI Google ML Kit chuẩn xác 4 góc)",
+  "downloadUrl": "https://github.com/thomastuanle94-source/SmartScanPro/releases/download/v2.2.0/SmartScan-v2.2.0.apk",
+  "releaseNotes": "- Nâng cấp lớn: Tích hợp công nghệ Google ML Kit AI Document Scanner (cùng lõi AI của Google Drive/Files) giúp nhận diện chính xác tuyệt đối 4 góc giấy, sổ lò xo, bìa màu trên mọi mặt bàn mà không bị lệch góc hay nhầm nền\n- Tự động chụp hàng loạt tới 50 trang, tự làm phẳng phối cảnh, khử bóng mờ, xóa ngón tay và chỉnh tay từng góc mượt mà\n- Giữ nguyên trọn bộ 4 tab không quảng cáo, chữ ký số, OCR offline, cài đặt màu/font & chỉ dùng 2 quyền tối thiểu an toàn Play Protect",
   "forceUpdate": false,
   "updatedAt": "2026-12-28"
 }
