@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "2.3.0",
-  "title": "SmartScan v2.3.0 (Bấm chụp thủ công Trang đơn & Đồng loạt)",
-  "downloadUrl": "https://github.com/thomastuanle94-source/SmartScanPro/releases/download/v2.3.0/SmartScan-v2.3.0.apk",
-  "releaseNotes": "- Chế độ mặc định mới: Bấm chụp thủ công (KHÔNG tự động chụp) cho cả Chụp trang đơn và Chụp đồng loạt nhiều trang\n- Thêm nút Xóa tờ cuối (Undo) ngay khi đang chụp đồng loạt, ảnh thu nhỏ + bộ đếm trang & nút Hoàn thành\n- Vẫn giữ nút riêng 'Quét AI' (Google ML Kit Document Scanner) ngay trên Trang chủ để dùng khi cần\n- Đầy đủ chọn màu trước khi scan, 4 tab không quảng cáo, bảo mật tối ưu chỉ 2 quyền (Camera + Internet HTTPS)",
+  "versionCode": 13,
+  "versionName": "2.3.1",
+  "title": "SmartScan v2.3.1 (Khôi phục khung AI chuẩn v2.2.0 cho cả Chụp đơn & Chụp loạt)",
+  "downloadUrl": "https://github.com/thomastuanle94-source/SmartScanPro/releases/download/v2.3.1/SmartScan-v2.3.1.apk",
+  "releaseNotes": "- Khắc phục triệt để lỗi lệch khung ở v2.3.0: khôi phục mặc định lõi Google ML Kit AI Document Scanner chuẩn xác 4 góc như v2.2.0 cho cả 'Chụp đơn' (1 trang) và 'Chụp loạt' (tối đa 50 trang)\n- Mẹo bấm chụp tay không tự chụp: trong màn hình quét AI, nhấn 1 lần nút 'Thủ công (Manual)' góc trên — máy sẽ nhớ chế độ bấm chụp tay mà vẫn giữ khung AI bắt đúng 4 góc giấy 100%\n- Bảo mật tối ưu chỉ 2 quyền (Camera + Internet HTTPS), chữ ký APK v2 + v3 hợp lệ",
   "forceUpdate": false,
   "updatedAt": "2026-12-29"
 }
